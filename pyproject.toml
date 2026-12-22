@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "csoai-governance-crosswalk-mcp"
-version = "1.0.15"
+version = "1.0.16"
 readme = "README.md"
 description = "Csoai Governance Crosswalk MCP server. Tools: query crosswalk, crosswalk bridge, compliance gap analysis. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -28,4 +28,5 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+csoai-governance-crosswalk-mcp = "server:main"
 csoai_governance_crosswalk_mcp = "server:main"
