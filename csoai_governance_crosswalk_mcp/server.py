@@ -15,7 +15,7 @@ from mcp.server.fastmcp import FastMCP
 
 # Tier authentication (connects to Stripe subscriptions)
 try:
-    from auth_middleware import get_tier_from_api_key, Tier, TIER_LIMITS
+    from .auth_middleware import get_tier_from_api_key, Tier, TIER_LIMITS
 
     AUTH_AVAILABLE = True
 except ImportError:
@@ -29,9 +29,9 @@ import os as _os
 import sys, os
 
 sys.path.insert(0, os.path.expanduser("~/clawd/meok-labs-engine/shared"))
-from auth_middleware import check_access
+from .auth_middleware import check_access
 try:
-    from compliance_neural import ComplianceNeuralNet
+    from .compliance_neural import ComplianceNeuralNet
 except Exception:
     class ComplianceNeuralNet:
         def __init__(self, *a, **k): pass
