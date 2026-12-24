@@ -9,8 +9,8 @@ ENV PYTHONPATH=/app/shared:$PYTHONPATH
 RUN pip install --no-cache-dir mcp httpx
 
 COPY shared/ ./shared/
-COPY server.py .
+COPY csoai_governance_crosswalk_mcp ./csoai_governance_crosswalk_mcp
 
 EXPOSE 8000
 
-CMD ["python", "server.py"]
+CMD ["python", "-m", "csoai_governance_crosswalk_mcp"]
